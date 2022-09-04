@@ -33,6 +33,9 @@
 `http://localhost:8080/showBooks?search={keyword}&sortByTitle={true/false}&page={int}&size={int}`
 ![searchByTitleAndPage](https://github.com/ROHITHKUMARN/book-review-listing/blob/master/images/searchByTitleAndPage.png)
 
+### Error page when failed to fetch results
+![errorPage](https://github.com/ROHITHKUMARN/book-review-listing/blob/master/images/error.png)
+
 
 ## Rest Calls on the Server side:
 
